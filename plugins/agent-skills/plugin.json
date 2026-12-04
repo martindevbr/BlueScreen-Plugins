@@ -1,0 +1,13 @@
+{
+  "id": "agent-skills",
+  "name": "Agent Skills",
+  "description": "Veja, pesquise e edite as skills e as memórias do Claude Code e do Codex num lugar só: o que cada skill faz, quando o agente usa, seus scripts e arquivos, as ligações entre memórias e os problemas no cabeçalho.",
+  "version": "0.1.0",
+  "author": "Martin Hartfelder",
+  "license": "MIT",
+  "category": "ia",
+  "keywords": ["skills", "agent skills", "memória", "claude code", "codex", "claude.md", "agents.md", "ia", "prompts"],
+  "icon": "icon.svg",
+  "order": 45,
+  "server": "server.mjs"
+}
